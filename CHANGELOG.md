@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.2.1 (December 2026)
+- **Removed the Windows app connections section** (Weather Wire, weather radio receiver and the status address) from the **Checks** tab. Warnings keep coming from the National Weather Service every minute as before. The status address for Heartbeat and other monitors still works; it's listed in the README.
+
 ## 3.2.0 (December 2026)
 - **Pulsing bullseye on new warnings and watches** for your home, near your home and for your saved places, in the alert's own color. On a moving storm it sits right on the storm. Choose how long it stays (1, 5, 15 or 30 minutes, or as long as the alert lasts) in **Display**.
 - **Arrow showing which way warned storms are moving.**

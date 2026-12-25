@@ -19,8 +19,6 @@
 | 🌀 **Early heads-up** | Radar-detected tornado rotation (TVS) and strong mesocyclones near your places, often before a warning |
 | 🌊 **Hurricanes** | National Hurricane Center forecast cones, tracks and forecast points |
 | 📱 **Phones** | Telegram alerts per place (Home, Work, School…) with all-clear messages |
-| ⚡ **Fastest feed** | NOAA Weather Wire: warnings pushed within seconds |
-| 📻 **No internet** | NOAA Weather Radio alerts through a USB radio receiver |
 | ✅ **Health** | Daily self-check and a local status address for monitoring apps such as Heartbeat |
 
 ## Features
@@ -52,30 +50,9 @@ It is now in the Start menu and on the desktop, starts with Windows, and watches
 
 ## Optional connections
 
-### NOAA Weather Wire (fastest warnings)
- (fastest warnings)
-
-1. Email **NWWS.Issue@noaa.gov** and ask for an NWWS Open Interface (NWWS-OI) account. Include your first and last name, company (you can write "Personal"), address, phone and email. Approval can take 10 days or more.
-2. When the user ID and password arrive, open Stormkeep → cog → **Checks** tab → **Windows app connections**.
-3. Type the user ID and password and click **Save to Windows app**. The status changes to **connected**.
-
-### NOAA Weather Radio receiver (works without internet)
-
-1. Buy an RTL-SDR USB radio receiver (for example RTL-SDR Blog V4) with its antenna.
-2. Install its driver with **Zadig** (https://zadig.akeo.ie/): plug in the receiver, choose *Bulk-In, Interface (Interface 0)*, select *WinUSB*, click *Replace Driver*.
-3. Download Windows builds of **rtl_fm** (from the rtl-sdr release) and **multimon-ng**, and put both in one folder, for example `C:\SDR`.
-4. Look up your local NOAA Weather Radio frequency on the NWS station list (https://www.weather.gov/nwr/station_search).
-5. In Stormkeep → **Checks** → **Windows app connections**, enter this command (with your frequency) and click **Save to Windows app**:
-
-   ```
-   C:\SDR\rtl_fm -f 162.550M -s 22050 -g 40 - | C:\SDR\multimon-ng -t raw -a EAS -
-   ```
-
-6. The status changes to **running**. Keep the computer on a battery backup so it still works in a power cut.
-
 ### Heartbeat or other monitors
 
-Add this address to your monitor. It answers **200** when everything works and **503** when something is wrong (no weather data, a failed self-check, the Weather Wire or radio receiver down, or the page not responding):
+Add this address to your monitor. It answers **200** when everything works and **503** when something is wrong (no weather data, a failed self-check, or the page not responding):
 
 ```
 http://localhost:8765/health
@@ -96,7 +73,7 @@ See the [changelog](CHANGELOG.md).
 ## Privacy
 
 
-Everything runs on your computer. Stormkeep downloads public weather data (National Weather Service, Iowa Environmental Mesonet, National Hurricane Center) and address lookups (Esri). Your settings stay on this PC; the Weather Wire password is encrypted for your Windows account. Phone alerts go only to the Telegram chats you enter. The status address only answers on this computer.
+Everything runs on your computer. Stormkeep downloads public weather data (National Weather Service, Iowa Environmental Mesonet, National Hurricane Center) plus maps and address lookups (Esri, with USGS and U.S. Census Bureau as free options and backup). Your settings stay on this PC. Phone alerts go only to the Telegram chats you enter. The status address only answers on this computer.
 
 ## Safety notice
 
