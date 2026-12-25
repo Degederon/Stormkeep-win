@@ -35,9 +35,9 @@ Stormkeep needs the internet to get warnings and radar. When it contacts these s
 | Service | What is sent | When |
 | --- | --- | --- |
 | National Weather Service (api.weather.gov) | Coordinates of your home and places | When checking forecast zones and warnings |
-| Esri (ArcGIS Online) | Map area being viewed | While the Esri map style is shown (the default) |
+| Esri (ArcGIS Online) | Map area being viewed; addresses, towns and ZIP codes you type, and your home's location so nearby results come first | While the Esri map style is shown (the default), and when you search or set an address |
 | U.S. Geological Survey (The National Map) | Map area being viewed | While a USGS map style is shown |
-| U.S. Census Bureau (TIGERweb and Census Geocoder) | Map area being viewed (place names); addresses, towns and ZIP codes you type | When the map shows place names, and when you search or set an address |
+| U.S. Census Bureau (TIGERweb and Census Geocoder) | Map area being viewed (place names); addresses, towns and ZIP codes you type | When the map shows place names, and as a backup when Esri can't find an address |
 | Iowa Environmental Mesonet, Iowa State University | Map area being viewed (radar pictures) | While the radar is shown |
 | National Hurricane Center (NOAA) | Nothing personal | Hurricane cones |
 | Microsoft (online voices through Microsoft Edge) | The text of spoken announcements, which can include your town name | Only if you choose a Microsoft online "Natural" voice |

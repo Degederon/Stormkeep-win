@@ -1,5 +1,9 @@
 # Stormkeep changelog
 
+## 3.0.9 (December 2026)
+- **Esri's map is now the default for everyone.** It switches over once. If you pick a different map style afterwards, Stormkeep keeps your choice.
+- **Esri address search is back.** Suggestions while you type and address lookups use Esri first, with results near your home at the top. If Esri can't be reached or can't find the address, the free Census lookup takes over.
+
 ## 3.0.8 (December 2026)
 - **Esri's dark gray map is back** and is the default map style again. The free USGS and Census maps are still in the list under **Settings → Map style**, and if you picked one of them before, Stormkeep keeps your choice.
 
