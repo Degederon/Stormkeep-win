@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.0.8 (December 2026)
+- **Esri's dark gray map is back** and is the default map style again. The free USGS and Census maps are still in the list under **Settings → Map style**, and if you picked one of them before, Stormkeep keeps your choice.
+
 ## 3.0.4 (December 2026)
 - Maps and address lookups now use only free U.S. government services: maps from the USGS (The National Map) and place names and addresses from the Census Bureau. Esri is no longer used.
 - New **Map style** setting (Display tab): Dark topographic (default), Dark terrain with town names, and Satellite with town names.
