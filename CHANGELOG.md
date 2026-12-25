@@ -1,5 +1,11 @@
 # Stormkeep changelog
 
+## 3.2.0 (December 2026)
+- **Pulsing bullseye on new warnings and watches** for your home, near your home and for your saved places, in the alert's own color. On a moving storm it sits right on the storm. Choose how long it stays (1, 5, 15 or 30 minutes, or as long as the alert lasts) in **Display**.
+- **Arrow showing which way warned storms are moving.**
+- **Choose what auto-zoom flies to:** warnings for your home, watches, warnings near your home (with your own distance), your saved places, radar rotation and hurricane cones, each on or off in **Display**.
+- Both are explained in the **Map key**.
+
 ## 3.1.0 (December 2026)
 - **Seven Esri map styles** in **Display → Map style**: Dark gray (the default, best for weather), Light gray, Satellite with names, Streets, Topographic, Terrain, and National Geographic style. The three USGS and Census maps are still there too.
 
