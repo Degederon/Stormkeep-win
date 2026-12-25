@@ -59,8 +59,9 @@ Each is the property of its owners and is used under the license shown.
    National Weather Service / NOAA (public domain); Iowa Environmental Mesonet, Iowa State
    University; National Hurricane Center; U.S. Geological Survey, The National Map (base
    maps, public domain); U.S. Census Bureau, TIGERweb and Census Geocoder (place names and
-   address lookup, public domain); Esri, World Dark Gray Canvas base map and reference
-   labels and the ArcGIS World Geocoding Service for address search (Esri and its data
+   address lookup, public domain); Esri, ArcGIS Online base maps (Dark Gray and Light Gray
+   Canvas, World Imagery, Street Map, Topographic, Terrain, National Geographic) and
+   reference layers, and the ArcGIS World Geocoding Service for address search (Esri and its data
    providers, used under Esri's terms of use).
 
 

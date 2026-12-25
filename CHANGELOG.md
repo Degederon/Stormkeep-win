@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.1.0 (December 2026)
+- **Seven Esri map styles** in **Display → Map style**: Dark gray (the default, best for weather), Light gray, Satellite with names, Streets, Topographic, Terrain, and National Geographic style. The three USGS and Census maps are still there too.
+
 ## 3.0.9 (December 2026)
 - **Esri's map is now the default for everyone.** It switches over once. If you pick a different map style afterwards, Stormkeep keeps your choice.
 - **Esri address search is back.** Suggestions while you type and address lookups use Esri first, with results near your home at the top. If Esri can't be reached or can't find the address, the free Census lookup takes over.
