@@ -1,5 +1,9 @@
 # Stormkeep changelog
 
+## 3.3.4 (December 2026)
+- **The center button (◎) and Home always take you home**, wherever you are looking on the map. Pressing them during an auto-zoom now stops it for good; before, the auto-zoom could pull the map back to the storm a few seconds later.
+- Home is centered correctly in the part of the map you can see, including when the alert list is slid away.
+
 ## 3.3.3 (December 2026)
 - The all-clear now says **"The warning for your area has ended."** (or "watch" or "alert"), on screen, out loud and in phone messages.
 
