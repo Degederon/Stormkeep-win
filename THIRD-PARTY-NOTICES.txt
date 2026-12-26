@@ -1,7 +1,7 @@
 STORMKEEP - THIRD-PARTY NOTICES
 ================================
 
-Stormkeep (c) 2026 Jay Appell. All rights reserved.
+Stormkeep (c) 2026 Jay Appell. Freeware under the MIT license (see LICENSE).
 Stormkeep includes or uses the third-party software and data listed below.
 Each is the property of its owners and is used under the license shown.
 

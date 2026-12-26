@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/version-2.9.3-8A2BE2" alt="version 2.9.3">
-  <img src="https://img.shields.io/badge/License-All%20rights%20reserved-yellow.svg" alt="License: All rights reserved">
+  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT">
 </p>
 
 ## What it does
@@ -81,4 +81,6 @@ Stormkeep is not an official warning service and is not affiliated with or endor
 
 ## License
 
-Copyright © 2026 Jay Appell. All rights reserved. You may download and run the official release for your own use. See [LICENSE](LICENSE).
+Freeware by Jay Appell (Degederon). Free to use, copy, change and share under the [MIT license](LICENSE). Stormkeep includes other people's free software (the Piper speech engine, espeak-ng, Leaflet and voice models), each under its own license; see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
+Stormkeep is provided as is, without warranty. It is not an official warning service; always keep a second way to get warnings.

@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.2.2 (December 2026)
+- **Stormkeep is now freeware under the MIT license:** free to use, copy, change and share. The About screen shows it.
+
 ## 3.2.1 (December 2026)
 - **Removed the Windows app connections section** (Weather Wire, weather radio receiver and the status address) from the **Checks** tab. Warnings keep coming from the National Weather Service every minute as before. The status address for Heartbeat and other monitors still works; it's listed in the README.
 
