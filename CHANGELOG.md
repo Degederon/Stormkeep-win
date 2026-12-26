@@ -1,5 +1,9 @@
 # Stormkeep changelog
 
+## 3.2.4 (December 2026)
+- **Satellite + names (Esri) is the new default map.** If you were on the old default (Dark gray), you're moved over once; any other map you picked is kept.
+- **Choose your map during setup:** the last welcome screen has a map picker. You can still change it any time in **Display → Map style**.
+
 ## 3.2.3 (December 2026)
 - The download page moved to **github.com/Degederon/Stormkeep-Win**. Updates, the privacy policy and the About links now point there. Old links still work.
 
