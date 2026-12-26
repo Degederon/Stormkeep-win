@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.3.1 (December 2026)
+- **Removed the "Nearest radar: wind velocity" view.** The radar service no longer publishes it, so it showed an empty map. If you were using it, Stormkeep switches you to **Nearest radar: storm rotation**, the velocity view that still works.
+
 ## 3.3.0 (December 2026)
 - **Every kind of warning, not just storms.** Stormkeep now watches 37 kinds of National Weather Service alerts: tornado, severe thunderstorm, extreme and high wind, dust storm, hurricane, tropical storm, storm surge, flash flood, flood, coastal flood, winter storm, blizzard, ice storm, snow squall, extreme cold, wind chill, extreme heat, fire, earthquake, tsunami, volcano, and emergency orders from local officials (evacuation, shelter in place, hazardous materials, civil danger, law enforcement, nuclear and radiological). All are on; turn any off on the **Alerts** tab, now grouped by kind.
 - **Act-now alarm:** tsunami warnings, evacuation orders, shelter-in-place and earthquake warnings for your home now get the same loud repeating alarm as tornado and extreme wind warnings, with the right words on the banner ("LEAVE NOW", "MOVE TO HIGH GROUND NOW", "GO INDOORS NOW").
