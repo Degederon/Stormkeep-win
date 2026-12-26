@@ -1,5 +1,14 @@
 # Stormkeep changelog
 
+## 3.3.0 (December 2026)
+- **Every kind of warning, not just storms.** Stormkeep now watches 37 kinds of National Weather Service alerts: tornado, severe thunderstorm, extreme and high wind, dust storm, hurricane, tropical storm, storm surge, flash flood, flood, coastal flood, winter storm, blizzard, ice storm, snow squall, extreme cold, wind chill, extreme heat, fire, earthquake, tsunami, volcano, and emergency orders from local officials (evacuation, shelter in place, hazardous materials, civil danger, law enforcement, nuclear and radiological). All are on; turn any off on the **Alerts** tab, now grouped by kind.
+- **Act-now alarm:** tsunami warnings, evacuation orders, shelter-in-place and earthquake warnings for your home now get the same loud repeating alarm as tornado and extreme wind warnings, with the right words on the banner ("LEAVE NOW", "MOVE TO HIGH GROUND NOW", "GO INDOORS NOW").
+- **Spoken safety advice for every alert**, and the Weather Service's official color for each on the map.
+- **New setup screens:** choose what to be warned about, pick and preview the alarm sounds, voice and volume, choose the map, and turn on the bullseye, auto-zoom and screen flash. **About → Run setup again** brings them back any time.
+- **New tests** on the Checks tab: flood warning, evacuation order and winter storm warning.
+- Clearer wording throughout: Stormkeep is a severe weather and emergency alarm, not just a tornado alarm.
+- Checking all these alert types takes only 5 requests a minute.
+
 ## 3.2.4 (December 2026)
 - **Satellite + names (Esri) is the new default map.** If you were on the old default (Dark gray), you're moved over once; any other map you picked is kept.
 - **Choose your map during setup:** the last welcome screen has a map picker. You can still change it any time in **Display → Map style**.

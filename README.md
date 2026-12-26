@@ -1,9 +1,9 @@
 <p align="center"><img src="icon.svg" width="96" alt="Stormkeep icon"></p>
 <h1 align="center">Stormkeep</h1>
-<p align="center"><b>Live tornado, storm and hurricane warnings for your home, with sirens, voice, radar and phone alerts.</b></p>
+<p align="center"><b>Severe weather and emergency alerts for your home: tornadoes, hurricanes, floods, winter storms and more, with sirens, voice, radar and phone alerts.</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/version-2.9.3-8A2BE2" alt="version 2.9.3">
+  <img src="https://img.shields.io/badge/version-3.3.0-8A2BE2" alt="version 3.3.0">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT">
 </p>
 
@@ -11,8 +11,8 @@
 
 | Area | Items |
 |---|---|
-| 🌪️ **Warnings** | Tornado, severe thunderstorm, extreme wind, flash flood, hurricane, tropical storm and storm surge warnings and watches from the National Weather Service |
-| 🚨 **Alarms** | 12 alarm sounds, natural Microsoft voice with offline backup, full-volume alarm for Tornado Emergency and PDS warnings, all-clear announcements |
+| 🌪️ **Warnings** | Every National Weather Service warning and watch for your home: tornado, severe thunderstorm, extreme and high wind, hurricane, tropical storm, storm surge, flash flood, flood, coastal flood, winter storm, blizzard, ice storm, snow squall, extreme cold, extreme heat, dust storm, fire, earthquake, tsunami, and emergency orders such as evacuation, shelter in place and hazardous materials |
+| 🚨 **Alarms** | 12 alarm sounds, natural Microsoft voice with offline backup, a loud repeating alarm for act-now alerts (tornado, extreme wind, tsunami, evacuation, shelter in place), safety advice spoken for every alert, all-clear announcements |
 | 🗺️ **Map** | Live radar or a smooth past-hour loop (one click to switch), warning outlines, storm paths with arrival and clear times, timeline you can scrub |
 | 🔮 **Next hour** | Estimated storm movement for the next 30–60 minutes, with a heads-up when a storm may reach your area |
 | 🔍 **Look up** | Any address, city or ZIP: alerts there, nearby warnings and storms, distance from home, one click to add it to your places |
@@ -25,14 +25,14 @@
 
 - **Runs in the tray** and starts with Windows. Closing the window keeps it watching.
 - **Never slowed down** in the background, unlike a browser tab.
-- **Windows notifications** for every alert, and the window jumps to the front for nearby tornadoes.
+- **Windows notifications** for every alert, and the window jumps to the front for act-now alerts and nearby tornadoes.
 - **Kiosk mode** for a dedicated screen or wall display.
 - **Auto-zoom** flies to each important new alert, then back to your view.
 - **Keyboard shortcuts**: H home, L loop or live radar, F look up a place, K kiosk mode.
 
 ## Download
 
-**[⬇ Download the latest version](../../releases/latest)**: click **Stormkeep Setup.exe** under *Assets*.
+**[⬇ Download the latest version](../../releases/latest)**: click the **Stormkeep Setup** .exe file under *Assets*.
 
 Needs Windows 10 or 11 (64-bit). Nothing else to install.
 
