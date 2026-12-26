@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.3.3 (December 2026)
+- The all-clear now says **"The warning for your area has ended."** (or "watch" or "alert"), on screen, out loud and in phone messages.
+
 ## 3.3.2 (December 2026)
 - **The alert list slides out of the way.** It shows when Stormkeep opens, then slides off to the right after 30 seconds, leaving a small **Alerts** tab with the count. Move the mouse to the right edge of the screen, or click the tab, and it slides back. It stays open while the mouse is over it, and comes back by itself when a new alert arrives for your home or nearby. Turn it off or change the time (10 seconds to 2 minutes) in **Display**.
 
