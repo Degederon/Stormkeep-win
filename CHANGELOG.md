@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.3.2 (December 2026)
+- **The alert list slides out of the way.** It shows when Stormkeep opens, then slides off to the right after 30 seconds, leaving a small **Alerts** tab with the count. Move the mouse to the right edge of the screen, or click the tab, and it slides back. It stays open while the mouse is over it, and comes back by itself when a new alert arrives for your home or nearby. Turn it off or change the time (10 seconds to 2 minutes) in **Display**.
+
 ## 3.3.1 (December 2026)
 - **Removed the "Nearest radar: wind velocity" view.** The radar service no longer publishes it, so it showed an empty map. If you were using it, Stormkeep switches you to **Nearest radar: storm rotation**, the velocity view that still works.
 
