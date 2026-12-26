@@ -72,4 +72,4 @@ If Stormkeep starts using information in a new way, this page will be updated be
 
 ## Contact
 
-Questions about privacy: open an issue at https://github.com/Degederon/stormkeep-download/issues
+Questions about privacy: open an issue at https://github.com/Degederon/Stormkeep-Win/issues

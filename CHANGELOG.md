@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.2.3 (December 2026)
+- The download page moved to **github.com/Degederon/Stormkeep-Win**. Updates, the privacy policy and the About links now point there. Old links still work.
+
 ## 3.2.2 (December 2026)
 - **Stormkeep is now freeware under the MIT license:** free to use, copy, change and share. The About screen shows it.
 
