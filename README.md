@@ -1,5 +1,5 @@
 <p align="center"><img src="icon.svg" width="96" alt="Stormkeep icon"></p>
-<h1 align="center">Stormkeep</h1>
+<h1 align="center">Stormkeep for Windows</h1>
 <p align="center"><b>Severe weather and emergency alerts for your home: tornadoes, hurricanes, floods, winter storms and more, with sirens, voice, radar and phone alerts.</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 | 11">
