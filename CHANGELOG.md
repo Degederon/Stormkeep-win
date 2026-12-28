@@ -1,5 +1,13 @@
 # Stormkeep changelog
 
+## 3.3.5 (December 2026)
+- **Radar notices say what the storm actually is.** The words "rotation" and "tornado" are now used only for tornado-type activity: a **possible tornado** (tornado signature) or a **rotating storm** (strength 10 or more). Weaker storms the radar flags are named by what it sees in them, **heavy rain**, **very heavy rain**, **snow or ice** or **storm with hail**, shown with a smaller yellow banner and a yellow circle on the map, and spoken as a calm "Weather notice" (for example: "Weather notice for Work. Heavy rain is 43 miles east-southeast, moving west-northwest at 52 miles per hour, toward the flood warning area. It could come within 30 miles around 3:17.").
+- "Reaches the area" now reads **"could come within 30 mi"**, which is what it always meant.
+- **Warnings for your saved places are announced.** When a warning (flood, winter storm, tornado and so on) starts or ends for one of your places, Stormkeep chimes, says it ("Flood warning for Work, until 9 PM. Your home is not affected.") and shows a banner in the warning's color. Watches and advisories stay quiet. Turn it off on the **Places** tab. Auto-zoom has a new choice, **Other warnings for my saved places**.
+- Radar notices disappear once their radar scan is 20 minutes old, even if the radar service stops answering. Before, a failed update could leave old ones on screen.
+- Storm motion and radar notices now share one download from the radar service, retried once, which fixes the frequent "storm motion data failed" messages.
+- New tests on the **Checks** tab: **Heavy rain on radar** and **Flood warning at a place**.
+
 ## 3.3.4 (December 2026)
 - **The center button (◎) and Home always take you home**, wherever you are looking on the map. Pressing them during an auto-zoom now stops it for good; before, the auto-zoom could pull the map back to the storm a few seconds later.
 - Home is centered correctly in the part of the map you can see, including when the alert list is slid away.
