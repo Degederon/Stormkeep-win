@@ -1,5 +1,15 @@
 # Stormkeep changelog
 
+## 3.3.7 (December 2026)
+- **No more false tornado scares from the radar.** The radar's automatic tornado check often fires in weak winter rain. Stormkeep now says "possible tornado" only when the storm itself is strong (heavy rain or stronger) and heading toward one of your places. A tornado signature in weak rain shows as a **yellow triangle** on the map ("likely a radar false alarm") with no banner and no voice.
+- **Storms moving away stay quiet.** The text says "moving away", and there is no banner or voice.
+- **Plain rain stays quiet.** Only heavy rain, very heavy rain, hail, rotating storms and possible tornadoes are spoken.
+- A real possible-tornado notice now ends calmly: "No warning has been issued. Stormkeep will sound the full alarm if one is."
+- **No false "lost connection" warning** when the internet blips for a moment (for example when the PC wakes up). It must be down for a minute first.
+- If a sentence of a spoken message fails to start, it is tried again instead of being left out.
+- Two chimes asked for at the same moment now play once.
+- The debug log no longer shows every voice helper line twice.
+
 ## 3.3.6 (December 2026)
 - **Click a banner to go there.** Clicking the banner for one of your saved places flies the map to that warning and the place. Clicking a radar notice banner flies to the storm, the place it is near and where it is heading. Home alert banners work as before.
 

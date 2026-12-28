@@ -3,7 +3,7 @@
 <p align="center"><b>Severe weather and emergency alerts for your home: tornadoes, hurricanes, floods, winter storms and more, with sirens, voice, radar and phone alerts.</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/version-3.3.6-8A2BE2" alt="version 3.3.6">
+  <img src="https://img.shields.io/badge/version-3.3.7-8A2BE2" alt="version 3.3.7">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT">
 </p>
 
