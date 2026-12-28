@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.3.6 (December 2026)
+- **Click a banner to go there.** Clicking the banner for one of your saved places flies the map to that warning and the place. Clicking a radar notice banner flies to the storm, the place it is near and where it is heading. Home alert banners work as before.
+
 ## 3.3.5 (December 2026)
 - **Radar notices say what the storm actually is.** The words "rotation" and "tornado" are now used only for tornado-type activity: a **possible tornado** (tornado signature) or a **rotating storm** (strength 10 or more). Weaker storms the radar flags are named by what it sees in them, **heavy rain**, **very heavy rain**, **snow or ice** or **storm with hail**, shown with a smaller yellow banner and a yellow circle on the map, and spoken as a calm "Weather notice" (for example: "Weather notice for Work. Heavy rain is 43 miles east-southeast, moving west-northwest at 52 miles per hour, toward the flood warning area. It could come within 30 miles around 3:17.").
 - "Reaches the area" now reads **"could come within 30 mi"**, which is what it always meant.
