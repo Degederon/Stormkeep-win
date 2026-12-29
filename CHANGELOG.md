@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.3.8 (December 2026)
+- **Fixed: county-wide alerts could be missed after starting without internet.** If Wi-Fi was down when Stormkeep started, it never looked up your county again, so alerts issued for a whole county or zone (rather than a drawn area) could be missed. Stormkeep now keeps the last good county lookup and uses it right away, retries a failed lookup every minute and as soon as the connection comes back, and does the same for saved places.
+
 ## 3.3.7 (December 2026)
 - **No more false tornado scares from the radar.** The radar's automatic tornado check often fires in weak winter rain. Stormkeep now says "possible tornado" only when the storm itself is strong (heavy rain or stronger) and heading toward one of your places. A tornado signature in weak rain shows as a **yellow triangle** on the map ("likely a radar false alarm") with no banner and no voice.
 - **Storms moving away stay quiet.** The text says "moving away", and there is no banner or voice.
