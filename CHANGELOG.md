@@ -1,5 +1,8 @@
 # Stormkeep changelog
 
+## 3.3.9 (January 2027)
+- **Fixed "Radar rotation data: Failed to fetch" and "storm motion data failed".** The Iowa Environmental Mesonet now passes some data requests on to its second address, iem.weather.im, and browsers refuse that hand-off for data downloads. Stormkeep now tries the usual address and then the second one directly, and remembers which one works. This also covers the nearest-radar picture list and the self-check.
+
 ## 3.3.8 (December 2026)
 - **Fixed: county-wide alerts could be missed after starting without internet.** If Wi-Fi was down when Stormkeep started, it never looked up your county again, so alerts issued for a whole county or zone (rather than a drawn area) could be missed. Stormkeep now keeps the last good county lookup and uses it right away, retries a failed lookup every minute and as soon as the connection comes back, and does the same for saved places.
 
